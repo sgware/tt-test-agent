@@ -34,7 +34,7 @@ java -jar build/jar/tt-test-agent.jar
 ```
 
 You can explicitly set the agent's URL and port number. The `-password` flag
-will cause the agent to prompt you to type a password before it starts.
+will make the agent prompt you for a password before it starts.
 ```
 java -jar build/jar/tt-test-agent.jar -url tandemtales.net -port 9005 -password
 ```
@@ -42,7 +42,7 @@ java -jar build/jar/tt-test-agent.jar -url tandemtales.net -port 9005 -password
 If you set the URL, port, or password explicitly when starting the agent, those
 values will be used. If you do not set them, the agent will attempt to read them
 from
-(environment variables)[https://sgware.com/tt-client-java/edu/uky/cs/nil/tt/Client.html].
+[environment variables](https://sgware.com/tt-client-java/edu/uky/cs/nil/tt/Client.html).
 If they are not present, the agent will use the default values of `localhost`,
 `9005`, and `null` respectively.
 
