@@ -8,8 +8,7 @@ proposed actions.
 
 This library is written in pure Java and depends on the
 [Tandem Tales Java client library](https://github.com/sgware/tt-client-java).
-You can download a [pre-built JAR](build/jar) with with the dependencies
-included.
+You can download a [pre-built JAR](build/jar) with the dependencies included.
 
 You can build this project from source using [Maven](https://maven.apache.org/):
 ```
@@ -22,8 +21,8 @@ The [JavaDoc API is here](https://sgware.github.io/tt-test-agent).
 
 # Usage
 
-Assuming you are in the project root directory, you can can display the agent's
-help message like this:
+Assuming you are in the project root directory, you can display the agent's help
+message like this:
 ```
 java -jar build/jar/tt-test-agent.jar -help
 ```
@@ -54,7 +53,7 @@ Development of this software was sponsored in part by a grant from the US
 National Science Foundation, #2145153.
 
 This project is released under the
-[General Public License version 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
+[GNU General Public License version 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
 In short, this means you are free to download, use, modify, and redistribute
 this software as long as you continue to acknowledge the original copyright
 holders and as long as you make the software that you create with this library

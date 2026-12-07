@@ -22,7 +22,7 @@ import edu.uky.cs.nil.tt.world.World;
  * {@link Turn.Type#SUCCEED} or {@link Turn.Type#PROPOSE} turn uniformly at
  * random.</li>
  * <li>If the previous turn was a proposal, the agent always chooses the
- * first {@link Turn.Type#SUCCEED} action.</li>
+ * first {@link Turn.Type#SUCCEED} turn.</li>
  * </ul>
  * 
  * @author Stephen G. Ware
@@ -56,8 +56,8 @@ public class TestAgent extends Client {
 	/**
 	 * Creates a test agent that will connect to the given URL and network port.
 	 * 
-	 * @param url the URL to which agents will connect
-	 * @param port the network port to which the agents will connect
+	 * @param url the URL to which agent will connect
+	 * @param port the network port to which the agent will connect
 	 * @param password the password the agent will use when connecting
 	 */
 	public TestAgent(String url, int port, String password) {
