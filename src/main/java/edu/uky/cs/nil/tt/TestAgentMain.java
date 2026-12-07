@@ -14,9 +14,9 @@ public class TestAgentMain {
 		"Usage: java -jar tt-test-agent.jar [OPTIONS]\n" +
 		"Options:\n" +
 		"  -help           Print this message and halt.\n" +
-		"  -url <string>   The URL to which agents will connect (default: localhost).\n" +
-		"  -port <number>  The network port to which agents will connect (default: " + Settings.DEFAULT_PORT + ").\n" +
-		"  -password       Prompts you to type a password before starting (default off).";
+		"  -url <string>   The URL to which agents will connect (default: read from environment or localhost).\n" +
+		"  -port <number>  The network port to which agents will connect (default: read from environment or " + Settings.DEFAULT_PORT + ").\n" +
+		"  -password       Prompts you to type a password before starting (default: read from environment or null).";
 	
 	/**
 	 * A private constructor to prevent creation of instances.
@@ -38,13 +38,17 @@ public class TestAgentMain {
 			System.out.println(USAGE);
 			return;
 		}
-		String url = "localhost";
+		String url = System.getenv(Client.ENVIRONMENT_VARIABLE_URL);
+		if(url == null)
+			url = "localhost";
 		if(arguments.contains("url"))
 			url = arguments.getValue("url");
 		int port = Settings.DEFAULT_PORT;
+		if(System.getenv(Client.ENVIRONMENT_VARIABLE_PORT) != null)
+			port = Integer.parseInt(System.getenv(Client.ENVIRONMENT_VARIABLE_PORT));
 		if(arguments.contains("port"))
 			port = Integer.parseInt(arguments.getValue("port"));
-		String password = null;
+		String password = System.getenv(Client.ENVIRONMENT_VARIABLE_PASSWORD);
 		if(arguments.contains("password")) {
 			Console console = System.console();
 			if(console == null)
