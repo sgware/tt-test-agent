@@ -58,9 +58,10 @@ public class TestAgent extends Client {
 	 * 
 	 * @param url the URL to which agents will connect
 	 * @param port the network port to which the agents will connect
+	 * @param password the password the agent will use when connecting
 	 */
-	public TestAgent(String url, int port) {
-		super("test", null, null, null, url, port);
+	public TestAgent(String url, int port, String password) {
+		super("test", password, null, null, null, null, url, port);
 	}
 	
 	@Override
